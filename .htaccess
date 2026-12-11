@@ -1,0 +1,9 @@
+# Protege scripts SQL, configurações privadas e arquivos usados fora da interface.
+Options -Indexes
+<FilesMatch "(?i)^(config(?:\.local|\.exemplo)?\.php|.*\.sql|documentação\.txt|\..*)$">
+    Require all denied
+</FilesMatch>
+# Vídeos privados são entregues pelo PHP após a verificação de matrícula.
+<FilesMatch "(?i)\.mp4$">
+    Require all denied
+</FilesMatch>

@@ -1,0 +1,47 @@
+Inventário do TROTIX. Consulte README.md para instalação e utilização.
+
+Base e segurança
+`config.exemplo.php`
+`.htaccess`
+`config.php`
+`conexao.php`
+`csrf.php`
+`auth.php`
+`helpers.php`
+`layout.php`
+Páginas públicas
+`index.php`
+`sobre.php`
+`produto.php`
+`login.php`
+`cadastro.php`
+`esqueci_senha.php`
+`redefinir_senha.php`
+Processamentos
+`processa_login.php`
+`processa_cadastro.php`
+`processa_editar_perfil.php`
+`processa_redefinicao.php`
+`processa_curso.php`
+`matricular.php`
+`logout.php`
+Cursos, matrículas e áreas privadas
+`aulas.php`
+`video.php`
+`formulario_curso.php`
+`area_aluno.php`
+`editar_perfil.php`
+`admin.php`
+`editar_curso.php`
+`excluir_curso.php`
+Banco
+`banco.sql`
+`migracao_recuperacao.sql`
+Interface
+`style.css`
+`script.js`
+`images/`
+`404.php`
+Documentação e capturas
+`README.md`
+`docs/`
